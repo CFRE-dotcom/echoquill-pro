@@ -8,6 +8,9 @@ For anything not listed, see the Releases page on GitHub.
 ECHOQUILL PRO
 ============================================================
 
+v2.66.7  (2026-12-19)
+    Dictation fix - EchoQuill now uses an NVIDIA graphics card only if one is installed AND working; otherwise it uses the CPU automatically. Adding or removing a graphics card no longer breaks voice-to-text.
+
 v2.66.6  (2026-10-23)
     Channel Watcher — the "Check now" button on each channel / playlist / keyword-search tab now checks ONLY the source open on that tab: it scans just that one for new videos, processes just its items, and shows the result on the same tab ("Checking this source…" → "Done — N new" / "Nothing new"). The main-window Check now still scans everything.
 
